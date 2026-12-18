@@ -1,7 +1,7 @@
 # Plasmids 3 and 4 of Albirhodobacter confluentis JCM 31536
 
-Two small circular plasmids were found during revision of the manuscript.
-They were assembled from the Illumina read pairs that did not map to the first assembly.
+Two small circular plasmids, assembled from the Illumina read pairs that did not map
+to the Trycycler assembly.
 
 | File | Content |
 |---|---|
@@ -12,6 +12,6 @@ They were assembled from the Illumina read pairs that did not map to the first a
 | make_ncbi_plasmid_update_v1.py | Script that built these files and ran the checks |
 | fix_gbff_v2.py | Script that set the organism, strain and plasmid names in the GenBank file |
 
-The four replicons of the first assembly are unchanged (GenBank JCAULP000000000).
-In GenBank the plasmid names are unnamed4 (Plasmid 3) and unnamed5 (Plasmid 4).
-Plasmids 3 and 4 were sent to GenBank on 18 December 2026 as an addition to that record.
+GenBank record JCAULP000000000 holds the chromosome, the chromid and Plasmids 1 and 2.
+Plasmids 3 and 4 were submitted to GenBank as an addition to that record
+(plasmid names unnamed4 and unnamed5).
