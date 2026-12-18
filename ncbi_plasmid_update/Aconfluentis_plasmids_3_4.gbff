@@ -1,11 +1,13 @@
 LOCUS       J31B2_p3               12280 bp    DNA     circular BCT 28-NOV-2026
-DEFINITION  plasmid unnamed1, complete sequence.
+DEFINITION  Albirhodobacter confluentis strain JCM 31536 plasmid unnamed4,
+            complete sequence.
 ACCESSION   J31B2_p3
 VERSION     J31B2_p3
 KEYWORDS    .
-SOURCE      None
-  ORGANISM  .
-            .
+SOURCE      Albirhodobacter confluentis
+  ORGANISM  Albirhodobacter confluentis
+            Bacteria; Pseudomonadati; Pseudomonadota; Alphaproteobacteria;
+            Rhodobacterales; Paracoccaceae; Albirhodobacter.
 COMMENT     Annotated with Bakta
             Software: v1.12.0
             Database: v6.0, full
@@ -27,8 +29,10 @@ COMMENT     Annotated with Bakta
             pseudogenes                    ::     0
 FEATURES             Location/Qualifiers
      source          1..12280
+                     /organism="Albirhodobacter confluentis"
                      /mol_type="genomic DNA"
-                     /plasmid="unnamed1"
+                     /strain="JCM 31536"
+                     /plasmid="unnamed4"
      gene            121..1128
                      /locus_tag="J31B2S_001"
      CDS             121..1128
@@ -461,13 +465,15 @@ ORIGIN
     12241 tctatatttc agataccagt aaccacatga aaataaatgt
 //
 LOCUS       J31B2_p4                8983 bp    DNA     circular BCT 28-NOV-2026
-DEFINITION  plasmid unnamed2, complete sequence.
+DEFINITION  Albirhodobacter confluentis strain JCM 31536 plasmid unnamed5,
+            complete sequence.
 ACCESSION   J31B2_p4
 VERSION     J31B2_p4
 KEYWORDS    .
-SOURCE      None
-  ORGANISM  .
-            .
+SOURCE      Albirhodobacter confluentis
+  ORGANISM  Albirhodobacter confluentis
+            Bacteria; Pseudomonadati; Pseudomonadota; Alphaproteobacteria;
+            Rhodobacterales; Paracoccaceae; Albirhodobacter.
 COMMENT     Annotated with Bakta
             Software: v1.12.0
             Database: v6.0, full
@@ -489,8 +495,10 @@ COMMENT     Annotated with Bakta
             pseudogenes                    ::     0
 FEATURES             Location/Qualifiers
      source          1..8983
+                     /organism="Albirhodobacter confluentis"
                      /mol_type="genomic DNA"
-                     /plasmid="unnamed2"
+                     /strain="JCM 31536"
+                     /plasmid="unnamed5"
      gene            121..1137
                      /locus_tag="J31B2S_014"
      CDS             121..1137
