@@ -1,0 +1,183 @@
+JOB 31 v1, Wed Dec 16 16:05:43 CST 2026
+
+===== 0. INPUT FILES (sequences and total bases)
+/work/tohamy/bmc_revision_v1/job12_v1/sets/Amarinus_three_replicons.fna  sequences=3  bases=3779645
+/work/tohamy/bmc_revision_v1/job12_v1/sets/Aconfluentis_four_large_replicons.fna  sequences=4  bases=4574439
+/work/tohamy/bmc_revision_v1/job12_v1/sets/Aconfluentis_six_replicons.fna  sequences=6  bases=4595702
+
+===== 1. ANIm BY DNADIFF (ref then query). FOUR = control, must match Table S12
+--- mari_vs_conf_FOUR
+TotalBases                   3779645              4574439
+AlignedBases       3122869(82.6233%)    3125377(68.3226%)
+AvgIdentity                  94.6673              94.6673
+1-to-1                           284                  284
+Relocations                       53                   40
+Translocations                    26                   37
+Inversions                        23                   25
+TotalSNPs                     155005               155005
+TotalIndels                     9638                 9638
+--- conf_FOUR_vs_mari
+TotalBases                   4574439              3779645
+AlignedBases       3125052(68.3155%)    3122538(82.6146%)
+AvgIdentity                  94.6707              94.6707
+1-to-1                           283                  283
+Relocations                       40                   53
+Translocations                    37                   26
+Inversions                        25                   23
+TotalSNPs                     154959               154959
+TotalIndels                     9780                 9780
+--- mari_vs_conf_SIX
+TotalBases                   3779645              4595702
+AlignedBases       3122869(82.6233%)    3125377(68.0065%)
+AvgIdentity                  94.6673              94.6673
+1-to-1                           284                  284
+Relocations                       53                   40
+Translocations                    26                   37
+Inversions                        23                   25
+TotalSNPs                     155005               155005
+TotalIndels                     9638                 9638
+--- conf_SIX_vs_mari
+TotalBases                   4595702              3779645
+AlignedBases       3125052(67.9994%)    3122538(82.6146%)
+AvgIdentity                  94.6707              94.6707
+1-to-1                           283                  283
+Relocations                       40                   53
+Translocations                    37                   26
+Inversions                        25                   23
+TotalSNPs                     154959               154959
+TotalIndels                     9780                 9780
+
+===== 2. SKANI. FOUR = control, must match Table S13 (94.44)
+skani 0.3.2
+--- four replicons
+Ref_file	Query_file	ANI	Align_fraction_ref	Align_fraction_query	Ref_name	Query_name
+/work/tohamy/bmc_revision_v1/job12_v1/sets/Aconfluentis_four_large_replicons.fna	/work/tohamy/bmc_revision_v1/job12_v1/sets/Amarinus_three_replicons.fna	94.44	65.88	79.73	cluster_002_consensus	cluster_001_consensus polypolish polypolish rotated=True rotated_gene=dnaA
+--- six replicons
+Ref_file	Query_file	ANI	Align_fraction_ref	Align_fraction_query	Ref_name	Query_name
+/work/tohamy/bmc_revision_v1/job12_v1/sets/Aconfluentis_six_replicons.fna	/work/tohamy/bmc_revision_v1/job12_v1/sets/Amarinus_three_replicons.fna	94.44	65.58	79.73	cluster_002_consensus	cluster_001_consensus polypolish polypolish rotated=True rotated_gene=dnaA
+
+===== 3. FLAGSTAT OF READS ON THE FIRST ASSEMBLIES (job 1, before)
+--- /work/tohamy/bmc_revision_v1/job1_coverage_v1/J17J1_illumina.flagstat.txt
+7459806 + 0 primary
+7428181 + 0 primary mapped (99.58% : N/A)
+--- /work/tohamy/bmc_revision_v1/job1_coverage_v1/J17J1_ont.flagstat.txt
+170792 + 0 primary
+150360 + 0 primary mapped (88.04% : N/A)
+--- /work/tohamy/bmc_revision_v1/job1_coverage_v1/J31B2_illumina.flagstat.txt
+7829192 + 0 primary
+7599769 + 0 primary mapped (97.07% : N/A)
+--- /work/tohamy/bmc_revision_v1/job1_coverage_v1/J31B2_ont.flagstat.txt
+249083 + 0 primary
+214897 + 0 primary mapped (86.28% : N/A)
+
+===== 4. FLAGSTAT OF ALL READS ON SIX REPLICONS (job 6 BAM files, after)
+samtools used: /work/tohamy/miniconda/envs/merqury_env/bin/samtools  samtools 1.25
+--- ill6.bam
+7829192 + 0 primary
+7802402 + 0 primary mapped (99.66% : N/A)
+primary reads 7829192  unmapped 26790 (0.342%)  bases 1174184698  unmapped bases 4015118 (0.342%)
+--- ont6.bam
+249083 + 0 primary
+215113 + 0 primary mapped (86.36% : N/A)
+primary reads 249083  unmapped 33970 (13.638%)  bases 1486147579  unmapped bases 82365301 (5.542%)
+
+===== 5. A. CONFLUENTIS ILLUMINA READS STILL UNMAPPED ON SIX REPLICONS
+reads unmapped: 26790
+reads in pairs with both mates unmapped: 10474
+reads unmapped with the mate mapped: 16316
+read pairs with one or both mates unmapped: 21553
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 43106 reads
+pairs written: 21553
+
+===== 6. KRAKEN2 OF THOSE READ PAIRS
+database: /work/tohamy/databases/kraken2_standard16_20260226
+21553 sequences (6.46 Mbp) processed in 0.326s (3963.3 Kseq/m, 1188.36 Mbp/m).
+  6174 sequences classified (28.65%)
+  15379 sequences unclassified (71.35%)
+percent, reads, rank, name (unclassified, then the 15 largest genera)
+ 71.35	15379	U	unclassified
+ 12.10	2608	G	Herbaspirillum
+  4.50	969	G	Homo
+  0.91	196	G	Microbacterium
+  0.57	122	G	Bradyrhizobium
+  0.51	110	G	Sphingomonas
+  0.46	100	G	Paracoccus
+  0.34	74	G	Sulfitobacter
+  0.25	53	G	Rhodobacter
+  0.24	52	G	Thioclava
+  0.21	45	G	Marivivens
+  0.13	29	G	Phaeobacter
+  0.12	26	G	Celeribacter
+  0.11	23	G	Pseudophaeobacter
+  0.11	24	G	Rhizobium
+  0.10	22	G	Roseovarius
+
+===== 7. UNICYCLER ASSEMBLY OF THOSE READ PAIRS (short-read mode)
+contigs: 2
+contigs of 1 kb or more (header gives length, depth and circular=true when circular):
+>1 length=1085 depth=1.00x
+>2 length=1027 depth=1.57x
+circular contigs: 0
+
+===== 8. JOB 21 (how the reference rows of Table S12 were made)
+total 8352
+-rw-r--r-- 1 tohamy lsuusers 1065866 Nov 28 14:57 Ac_chromid.fa
+-rw-r--r-- 1 tohamy lsuusers 3277098 Nov 28 14:57 Ac_chromosome.fa
+-rw-r--r-- 1 tohamy lsuusers  197290 Nov 28 14:57 Ac_plasmid_1_194kb.fa
+-rw-r--r-- 1 tohamy lsuusers   99603 Nov 28 14:57 Ac_plasmid_2_98kb.fa
+-rw-r--r-- 1 tohamy lsuusers   12475 Nov 28 14:57 Ac_plasmid_3_12kb.fa
+-rw-r--r-- 1 tohamy lsuusers    9130 Nov 28 14:57 Ac_plasmid_4_9kb.fa
+-rw-r--r-- 1 tohamy lsuusers  749595 Nov 28 14:57 Am_chromid.fa
+-rw-r--r-- 1 tohamy lsuusers 2914338 Nov 28 14:57 Am_chromosome.fa
+-rw-r--r-- 1 tohamy lsuusers  169754 Nov 28 14:57 Am_replicon_167kb.fa
+-rw-r--r-- 1 tohamy lsuusers     120 Nov 28 14:57 ani_Ac_chromid_Am_chromid.txt
+-rw-r--r-- 1 tohamy lsuusers     126 Nov 28 14:57 ani_Ac_chromid_Am_replicon_167kb.txt
+-rw-r--r-- 1 tohamy lsuusers     127 Nov 28 14:57 ani_Ac_chromosome_Am_chromosome.txt
+-rw-r--r-- 1 tohamy lsuusers     120 Nov 28 14:57 ani_Am_chromid_Ac_chromid.txt
+-rw-r--r-- 1 tohamy lsuusers     126 Nov 28 14:57 ani_Am_chromosome_Ac_chromosome.txt
+-rw-r--r-- 1 tohamy lsuusers     124 Nov 28 14:57 ani_Am_replicon_167kb_Ac_chromid.txt
+-rw-r--r-- 1 tohamy lsuusers    1754 Nov 28 14:57 REPORT_job21_v1.txt
+
+===== A. ANI BY REPLICON SET
+fastANI: /work/tohamy/miniconda/envs/fastani_env/bin/fastANI
+minimap2: /work/tohamy/miniconda/envs/assembly_preprocess_env/bin/minimap2
+   Ac_chromid.fa
+   Ac_chromosome.fa
+   Ac_plasmid_1_194kb.fa
+   Ac_plasmid_2_98kb.fa
+   Ac_plasmid_3_12kb.fa
+   Ac_plasmid_4_9kb.fa
+   Am_chromid.fa
+   Am_chromosome.fa
+   Am_replicon_167kb.fa
+
+comparison	query	ANI	fragments_mapped	fragments_total
+chromosomes alone	Am_chromosome	94.3627	833	957
+chromosomes alone	Ac_chromosome	94.5009	825	1076
+chromids alone	Am_chromid	94.0459	132	246
+chromids alone	Ac_chromid	94.1877	137	350
+167 kb replicon against the A. confluentis chromid	Am_replicon_167kb	95.395	38	55
+167 kb replicon against the A. confluentis chromid	Ac_chromid	94.9796	40	350
+
+the paper should quote one method for every ANI value. These are fastANI,
+the same tool used for the whole-genome values (94.3784 and 94.4485), so the
+ANIm value of 94.57 percent for the chromosomes should be replaced by the
+fastANI value above, or the method stated separately for each number.
+
+===== B. SEQUENCE SHARED WITH THE SMALL PLASMIDS
+
+--- Ac_plasmid_3_12kb against every other replicon, blocks of 500 bp or more
+   on Ac_chromosome        query 2318 to 5054, target 902392 to 905128, 2736 bp, 100.00 percent identity
+   on Ac_chromid           query 11350 to 12253, target 970336 to 971239, 903 bp, 99.67 percent identity
+
+--- Ac_plasmid_4_9kb against every other replicon, blocks of 500 bp or more
+   no block of 500 bp or more
+
+the reply to Reviewer 3 states an 858 bp segment identical to part of the
+chromid. Check it against the blocks above and use the length and identity
+printed here, or remove the claim if no such block appears.
+
+files in /work/tohamy/bmc_revision_v1/job21_v1
+
+JOB 31 DONE, Wed Dec 16 16:13:12 CST 2026

@@ -1,0 +1,96 @@
+JOB 34 v1, Thu Dec 17 05:31:49 CST 2026
+small plasmid files: 2 sequences, 24 proteins (expect 2 and 24)
+===== PART 1. REGION SHARED BY PLASMID 1 (194,491 bp) AND PLASMID 2 (98,181 bp)
+Traceback (most recent call last):
+  File "/work/tohamy/bmc_revision_v1/job34_helper_v1.py", line 71, in <module>
+    print("blocks of 500 bp or more at 80% identity or more: %d" % len(blocks))
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+TypeError: not enough arguments for format string
+PART 1 or 2 FAILED, see the lines above
+
+===== PART 3. GECCO ON PLASMIDS 3 AND 4
+gecco 0.10.3
+no clusters file (GECCO writes none when no cluster is found); last log lines:
+size 20, padding with 9 proteins
+✔ Predicting         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00 2/2 batches
+✔ Segmenting         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00 2/2 contigs
+! No gene clusters were found
+CONTROL, May run on the four large replicons: 2 cluster(s) in J31B2_polished_reoriented.clusters.tsv
+
+===== PART 4. ABRICATE ON PLASMIDS 3 AND 4
+abricate 1.4.0
+card: 0 hit(s)
+resfinder: 0 hit(s)
+argannot: 0 hit(s)
+megares: 0 hit(s)
+ncbi: 0 hit(s)
+plasmidfinder: 0 hit(s)
+vfdb: 0 hit(s)
+victors: 0 hit(s)
+ecoh: 0 hit(s)
+CONTROL, same tool on the A. confluentis large replicons, vfdb (Table S24 has one hit, acpXL): 1 hit(s)
+
+===== PART 5. EGGNOG-MAPPER ON THE 24 PROTEINS
+commands found in the May job files:
+eggNOG data folder: /work/tohamy/databases/eggnog_db
+[31mThere was an error retrieving eggnog-mapper DB data: not a valid file "/ddnB/work/tohamy/databases/eggnog/eggnog.db"[0m
+[0mMaybe you need to run download_eggnog_data.py[0m
+proteins with an eggNOG annotation: 19 of 24
+query | COG category | description | preferred name | KEGG ko
+#query | COG_category | Description | Preferred_name | KEGG_ko
+J31B2S_001 | L | Initiator Replication protein | - | -
+J31B2S_002 | - | - | - | -
+J31B2S_003 | L | Transposase | - | ko:K07483
+J31B2S_004 | L | COG3436 Transposase and inactivated derivatives | - | ko:K07484
+J31B2S_005 | S | COG3436 Transposase and inactivated derivatives | - | ko:K07484
+J31B2S_006 | - | - | - | -
+J31B2S_007 | - | - | - | -
+J31B2S_009 | - | - | - | -
+J31B2S_010 | L | Site-specific recombinases, DNA invertase Pin homologs | - | ko:K14060
+J31B2S_012 | S | ParE toxin of type II toxin-antitoxin system, parDE | - | -
+J31B2S_013 | K | addiction module antidote protein, CC2985 family | - | ko:K07746
+J31B2S_014 | L | Initiator Replication protein | - | -
+J31B2S_015 | - | - | - | -
+J31B2S_016 | S | ParE toxin of type II toxin-antitoxin system, parDE | - | -
+J31B2S_017 | K | Transcriptional regulator | - | -
+J31B2S_019 | L | HNH endonuclease | - | -
+J31B2S_020 | M | Forms passive diffusion pores that allow small molecular weight hydrophilic materials across the outer membrane | - | -
+J31B2S_021 | E | Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily | - | -
+J31B2S_022 | K | Transcriptional regulator | - | -
+
+===== PART 6. dbCAN ON THE 24 PROTEINS
+commands found in the May job files:
+dbCAN database folder: /work/tohamy/databases/dbcan_db
+dbCAN_hmm_results.tsv
+dbCANsub_hmm_raw.tsv
+dbCANsub_hmm_results.tsv
+diamond.out
+overview.tsv
+run.log
+uniInput.faa
+dbcan/overview.tsv: 0 protein(s) with a CAZyme call
+Gene ID	EC#	dbCAN_hmm	dbCAN_sub	DIAMOND	#ofTools	Recommend Results	Substrate
+
+===== PART 7. WHERE THE 'UNFILTERED' SKANI ROWS OF TABLE S43 CAME FROM
+      1 skani triangle --slow --full-matrix \
+      1 skani triangle:"
+      1 skani triangle \
+      1 skani dist --slow -q $OUT/fastas/${A}.fasta -r $OUT/fastas/${B}.fasta 2
+      1 skani dist \
+
+===== PART 8. RESISTANCE GENES, TABLE S23 AGAINST THE FILES ON DISK
+J17J1 AMRFinderPlus (May, with --plus): 2 row(s)
+Contig id | Element symbol | Element name | Type | Subtype | Class
+cluster_001_consensus | blaOXA | class D beta-lactamase | AMR | AMR | BETA-LACTAM
+cluster_001_consensus | catB | type B chloramphenicol O-acetyltransferase | AMR | AMR | PHENICOL
+J31B2 AMRFinderPlus (May, with --plus): 1 row(s)
+Contig id | Element symbol | Element name | Type | Subtype | Class
+cluster_001_consensus | catB | type B chloramphenicol O-acetyltransferase | AMR | AMR | PHENICOL
+small plasmids, any AMRFinderPlus output from November:
+/work/tohamy/bmc_revision_v1/job29_v1/amrfinder_J31B2_control.tsv
+/work/tohamy/bmc_revision_v1/job29_v1/amrfinder_small.tsv
+/work/tohamy/bmc_revision_v1/job22_v1/amrfinder_three.tsv
+/work/tohamy/bmc_revision_v1/job22_v1/amrfinder_six.tsv
+/work/tohamy/bmc_revision_v1/job28_v1/amrfinder_small.tsv
+
+END OF JOB 34, Thu Dec 17 07:12:33 CST 2026

@@ -1,0 +1,85 @@
+JOB 34 v2, Fri Dec 18 00:36:59 CST 2026
+===== PART 0. CODING DENSITY (bases inside annotated features / sequence length)
+CDS only | A. marinus 89.00% | A. confluentis four large replicons 88.88% | Plasmids 3 and 4 61.53% | A. confluentis six replicons 88.75%
+CDS, tRNA, rRNA, tmRNA, ncRNA | A. marinus 89.61% | A. confluentis four large replicons 89.38% | Plasmids 3 and 4 61.53% | A. confluentis six replicons 89.25%
+every annotated feature | A. marinus 89.67% | A. confluentis four large replicons 89.41% | Plasmids 3 and 4 61.53% | A. confluentis six replicons 89.28%
+CONTROL: the row that gives 89.8, 89.6 and 61.8 (Table 1 and the Bakta summaries) is the method Bakta uses; take the six replicon value from that row.
+
+===== PART 1. REGION SHARED BY PLASMID 1 (194,491 bp) AND PLASMID 2 (98,181 bp)
+blocks of 500 bp or more at 80% identity or more: 9
+bases of Plasmid 1 in blocks: 10397; bases of Plasmid 2 in blocks: 3345; length-weighted identity: 95.04%
+CONTROL (text says about 10 kb at 95%): PASS
+block | Plasmid 1 start-end | Plasmid 2 start-end | identity
+1 | 41286-42752 | 14075-12609 | 99.93
+2 | 45105-46578 | 12603-14076 | 99.80
+3 | 49262-50735 | 14076-12603 | 99.93
+4 | 74719-75756 | 14227-15279 | 83.68
+5 | 77716-78753 | 14227-15279 | 83.68
+6 | 115821-116859 | 14226-15279 | 83.70
+7 | 122790-124263 | 12603-14076 | 99.80
+8 | 143545-144120 | 14076-13501 | 100.00
+9 | 144121-144937 | 68878-68062 | 100.00
+
+Genes of Plasmid 1 with half or more of their length inside the shared blocks: 9
+start | end | strand | locus tag | gene | product
+41372 | 42481 | + | J31B2_021615 | - | IS110 family transposase
+45382 | 46491 | - | J31B2_021625 | - | IS110 family transposase
+49349 | 50458 | + | J31B2_021640 | - | IS110 family transposase
+74766 | 75701 | + | J31B2_021780 | - | Transposase IS4-like domain-containing protein
+77763 | 78698 | + | J31B2_021795 | - | Transposase IS4-like domain-containing protein
+115869 | 116804 | + | J31B2_021965 | - | Transposase IS4-like domain-containing protein
+123067 | 124176 | - | J31B2_021995 | - | IS110 family transposase
+143449 | 144099 | - | J31B2_022090 | - | hypothetical protein
+144174 | 144857 | - | J31B2_022095 | - | Putative transposase
+
+Genes of Plasmid 2 with half or more of their length inside the shared blocks: 3
+start | end | strand | locus tag | gene | product
+12880 | 13989 | - | J31B2_020895 | - | IS110 family transposase
+14293 | 15225 | + | J31B2_020900 | tnp | IS5 family transposase
+68142 | 68825 | + | J31B2_021220 | - | Putative transposase
+
+===== PART 2. PLASMIDS 3 AND 4 AGAINST THE A. MARINUS GENOME (TABLE S48 STYLE)
+query | filter | blocks | aligned bp | % of query | mean identity
+Plasmid 2 (control) | 80% and 1 kb | 0 | 0 | 0.00 | - | 
+Plasmid 2 (control) | 70% and 200 bp | 0 | 0 | 0.00 | - | 
+CONTROL Plasmid 2 proteins without a partner: 90 of 120 (Table S48 says 90 of 120): PASS
+Plasmid 3 | 80% and 1 kb | 0 | 0 | 0.00 | - | 
+Plasmid 3 | 70% and 200 bp | 0 | 0 | 0.00 | - | 
+Plasmid 4 | 80% and 1 kb | 0 | 0 | 0.00 | - | 
+Plasmid 4 | 70% and 200 bp | 0 | 0 | 0.00 | - | 
+
+query | proteins | partner on chromosome | on chromid | on chromid-like replicon | no partner | partners at 70% identity or more
+Plasmid 2 (control) | 120 | 24 | 6 | 0 | 90 | 1
+Plasmid 3 | 13 | 1 | 0 | 0 | 12 | 0
+Plasmid 4 | 11 | 0 | 0 | 0 | 11 | 0
+
+plasmid | locus tag | product | partner replicon | partner locus | identity | query coverage
+Plasmid 3 | J31B2S_001 | Plasmid replication protein RepB-V | no partner | - | - | -
+Plasmid 3 | J31B2S_002 | hypothetical protein | no partner | - | - | -
+Plasmid 3 | J31B2S_003 | IS66-like element accessory protein TnpA | no partner | - | - | -
+Plasmid 3 | J31B2S_004 | IS66 family insertion sequence element accessory protein TnpB | no partner | - | - | -
+Plasmid 3 | J31B2S_005 | IS66 family transposase | no partner | - | - | -
+Plasmid 3 | J31B2S_006 | Apea-like HEPN domain-containing protein | no partner | - | - | -
+Plasmid 3 | J31B2S_007 | hypothetical protein | no partner | - | - | -
+Plasmid 3 | J31B2S_008 | hypothetical protein | no partner | - | - | -
+Plasmid 3 | J31B2S_009 | Replication region DNA-binding N-term | no partner | - | - | -
+Plasmid 3 | J31B2S_010 | DNA invertase Pin-like site-specific DNA recombinase | Chromosome | J17J1_005760 | 46.667 | 100
+Plasmid 3 | J31B2S_011 | hypothetical protein | no partner | - | - | -
+Plasmid 3 | J31B2S_012 | Toxin | no partner | - | - | -
+Plasmid 3 | J31B2S_013 | Antitoxin | no partner | - | - | -
+Plasmid 4 | J31B2S_014 | Replication protein | no partner | - | - | -
+Plasmid 4 | J31B2S_015 | hypothetical protein | no partner | - | - | -
+Plasmid 4 | J31B2S_016 | Plasmid stabilization system | no partner | - | - | -
+Plasmid 4 | J31B2S_017 | Ribbon-helix-helix protein CopG domain-containing protein | no partner | - | - | -
+Plasmid 4 | J31B2S_018 | hypothetical protein | no partner | - | - | -
+Plasmid 4 | J31B2S_019 | HNH nuclease domain-containing protein | no partner | - | - | -
+Plasmid 4 | J31B2S_020 | hypothetical protein | no partner | - | - | -
+Plasmid 4 | J31B2S_021 | VOC domain-containing protein | no partner | - | - | -
+Plasmid 4 | J31B2S_022 | HTH tetR-type domain-containing protein | no partner | - | - | -
+Plasmid 4 | J31B2S_023 | hypothetical protein | no partner | - | - | -
+Plasmid 4 | J31B2S_024 | hypothetical protein | no partner | - | - | -
+
+===== PART 9. MEDIAN READ DEPTH OF EVERY REPLICON (for two new columns of Table S51)
+report files that hold the relative depths of Table S51 (0.59 and 0.63 for Plasmid 2):
+
+END OF JOB 34 v2, Fri Dec 18 00:37:22 CST 2026

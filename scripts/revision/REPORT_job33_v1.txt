@@ -1,0 +1,212 @@
+JOB 33 v1, Wed Dec 16 16:33:48 CST 2026
+
+===== 1. THE TWO BAKTA RUNS OF THE SMALL PLASMIDS
+/work/tohamy/bmc_revision_v1/job12_v1/bakta_small/:
+total 292
+-rw-r--r-- 1 tohamy lsuusers 52396 Nov 28 05:22 small.embl
+-rw-r--r-- 1 tohamy lsuusers  5339 Nov 28 05:22 small.faa
+-rw-r--r-- 1 tohamy lsuusers 14035 Nov 28 05:22 small.ffn
+-rw-r--r-- 1 tohamy lsuusers 21796 Nov 28 05:22 small.fna
+-rw-r--r-- 1 tohamy lsuusers 50913 Nov 28 05:22 small.gbff
+-rw-r--r-- 1 tohamy lsuusers 26704 Nov 28 05:22 small.gff3
+-rw-r--r-- 1 tohamy lsuusers  1523 Nov 28 05:22 small.hypotheticals.faa
+-rw-r--r-- 1 tohamy lsuusers   752 Nov 28 05:22 small.hypotheticals.tsv
+-rw-r--r-- 1 tohamy lsuusers  2201 Nov 28 05:22 small.inference.tsv
+-rw-r--r-- 1 tohamy lsuusers 70854 Nov 28 05:22 small.json
+-rw-r--r-- 1 tohamy lsuusers 16500 Nov 28 05:22 small.log
+-rw-r--r-- 1 tohamy lsuusers  2767 Nov 28 05:22 small.tsv
+-rw-r--r-- 1 tohamy lsuusers   378 Nov 28 05:22 small.txt
+
+/work/tohamy/bmc_revision_v1/job15_v1/bakta_small_v2/:
+total 288
+-rw-r--r-- 1 tohamy lsuusers 52243 Nov 28 13:56 small_v2.embl
+-rw-r--r-- 1 tohamy lsuusers  5380 Nov 28 13:56 small_v2.faa
+-rw-r--r-- 1 tohamy lsuusers 14158 Nov 28 13:56 small_v2.ffn
+-rw-r--r-- 1 tohamy lsuusers 21796 Nov 28 13:56 small_v2.fna
+-rw-r--r-- 1 tohamy lsuusers 50760 Nov 28 13:56 small_v2.gbff
+-rw-r--r-- 1 tohamy lsuusers 26687 Nov 28 13:56 small_v2.gff3
+-rw-r--r-- 1 tohamy lsuusers  1523 Nov 28 13:56 small_v2.hypotheticals.faa
+-rw-r--r-- 1 tohamy lsuusers   754 Nov 28 13:56 small_v2.hypotheticals.tsv
+-rw-r--r-- 1 tohamy lsuusers  2206 Nov 28 13:56 small_v2.inference.tsv
+-rw-r--r-- 1 tohamy lsuusers 70943 Nov 28 13:56 small_v2.json
+-rw-r--r-- 1 tohamy lsuusers 16149 Nov 28 13:56 small_v2.log
+-rw-r--r-- 1 tohamy lsuusers  2744 Nov 28 13:56 small_v2.tsv
+-rw-r--r-- 1 tohamy lsuusers   378 Nov 28 13:56 small_v2.txt
+--- /work/tohamy/bmc_revision_v1/job12_v1/bakta_small/small.gff3
+##sequence-region contig_1 1 12280
+##sequence-region contig_2 1 8983
+>contig_1 12280
+>contig_2 8983
+sequence checksum: d843857c8ee74a0326e4244167574078
+--- /work/tohamy/bmc_revision_v1/job15_v1/bakta_small_v2/small_v2.gff3
+##sequence-region contig_1 1 12280
+##sequence-region contig_2 1 8983
+>contig_1 12280
+>contig_2 8983
+sequence checksum: f4cee7c2d5a4362b33dc432ab08a0ac3
+--- CDS of run 1 (job 12): contig start end strand product
+contig_1 1 1008 + Plasmid replication protein RepB-V
+contig_1 1213 1521 + hypothetical protein
+contig_1 2291 2725 + IS66-like element accessory protein TnpA
+contig_1 2722 3075 + IS66 family insertion sequence element accessory protein TnpB
+contig_1 3138 4820 + IS66 family transposase
+contig_1 4954 5784 - Apea-like HEPN domain-containing protein
+contig_1 6523 7149 + hypothetical protein
+contig_1 7326 7451 - hypothetical protein
+contig_1 7658 8104 - Replication region DNA-binding N-term
+contig_1 8206 8745 - DNA invertase Pin-like site-specific DNA recombinase
+contig_1 9896 10087 + hypothetical protein
+contig_1 11342 11635 - Toxin
+contig_1 11625 11882 - Antitoxin
+contig_2 1 894 + Replication protein
+contig_2 941 1324 + hypothetical protein
+contig_2 1337 1630 - Plasmid stabilization system
+contig_2 1618 1902 - Ribbon-helix-helix protein CopG domain-containing protein
+contig_2 2436 3098 + hypothetical protein
+contig_2 3079 4071 + HNH nuclease domain-containing protein
+contig_2 4837 5727 - hypothetical protein
+contig_2 6410 6835 - VOC domain-containing protein
+contig_2 6904 7491 + HTH tetR-type domain-containing protein
+contig_2 8139 8450 - hypothetical protein
+contig_2 8564 8737 + hypothetical protein
+--- CDS of run 2 (job 15, final): contig start end strand locus tag product
+contig_1 121 1128 + J31B2S_001 Plasmid replication protein RepB-V
+contig_1 1333 1641 + J31B2S_002 hypothetical protein
+contig_1 2411 2845 + J31B2S_003 IS66-like element accessory protein TnpA
+contig_1 2842 3195 + J31B2S_004 IS66 family insertion sequence element accessory protein TnpB
+contig_1 3258 4940 + J31B2S_005 IS66 family transposase
+contig_1 5074 5904 - J31B2S_006 Apea-like HEPN domain-containing protein
+contig_1 6643 7269 + J31B2S_007 hypothetical protein
+contig_1 7446 7571 - J31B2S_008 hypothetical protein
+contig_1 7778 8224 - J31B2S_009 Replication region DNA-binding N-term
+contig_1 8326 8865 - J31B2S_010 DNA invertase Pin-like site-specific DNA recombinase
+contig_1 10016 10207 + J31B2S_011 hypothetical protein
+contig_1 11462 11755 - J31B2S_012 Toxin
+contig_1 11745 12002 - J31B2S_013 Antitoxin
+contig_2 121 1137 + J31B2S_014 Replication protein
+contig_2 1184 1567 + J31B2S_015 hypothetical protein
+contig_2 1580 1873 - J31B2S_016 Plasmid stabilization system
+contig_2 1861 2145 - J31B2S_017 Ribbon-helix-helix protein CopG domain-containing protein
+contig_2 2679 3341 + J31B2S_018 hypothetical protein
+contig_2 3322 4314 + J31B2S_019 HNH nuclease domain-containing protein
+contig_2 5080 5970 - J31B2S_020 hypothetical protein
+contig_2 6653 7078 - J31B2S_021 VOC domain-containing protein
+contig_2 7147 7734 + J31B2S_022 HTH tetR-type domain-containing protein
+contig_2 8382 8693 - J31B2S_023 hypothetical protein
+contig_2 8807 8980 + J31B2S_024 hypothetical protein
+
+===== 2. FIGURE 2 WITH THE FINAL ANNOTATION (version 10, same drawing code as version 9)
+wrote fig2_v10.py
+PROJECT_ROOT = /work/tohamy/albirhodobacter_genomes_2026
+Small plasmid files:
+    /work/tohamy/bmc_revision_v1/job15_v1/bakta_small_v2/small_v2.gff3
+    /work/tohamy/bmc_revision_v1/job15_v1/bakta_small_v2/small_v2.ffn
+   contig lengths found: {'contig_1': 12280, 'contig_2': 8983}
+
+CODON USAGE TABLE (r must match v4 for the five large replicons)
+   A. marinus | Chromosome | 2736 | 848907 | 74.75 | 1 |  |  | 
+   A. marinus | Chromid | 672 | 219073 | 74.82 | 0.9989 |  |  | 
+   A. marinus | Chromid-like replicon | 154 | 51287 | 76.41 | 0.9971 |  |  | 
+   A. confluentis | Chromosome | 3137 | 954460 | 73.66 | 1 |  |  | 
+   A. confluentis | Chromid | 951 | 313981 | 73.13 | 0.9966 |  |  | 
+   A. confluentis | Plasmid 1 | 198 | 55476 | 66.47 | 0.9328 |  |  | 
+   A. confluentis | Plasmid 2 | 120 | 29132 | 70.37 | 0.9391 |  |  | 
+   A. confluentis | Plasmid 3 | 13 | 2355 | 61.87 | 0.8325 | 0.9417 | 0.9892 | 0.00
+   A. confluentis | Plasmid 4 | 11 | 1998 | 59.96 | 0.8307 | 0.9295 | 0.9874 | 0.00
+   Plasmid 3: lowest r among 2000 same-size chromosome sets = 0.8725
+   Plasmid 4: lowest r among 2000 same-size chromosome sets = 0.8443
+
+SINGLE-COPY ORTHOLOGS (first run): 2627 pairs
+    A. marinus {'Chromosome': 2105, 'Chromid-like replicon': 67, 'Chromid': 455}
+    A. confluentis {'Chromosome': 2261, 'Plasmid 2': 2, 'Chromid': 362, 'Plasmid 1': 2}
+
+CHECK: single-copy orthologs on Plasmids 3 and 4 in other OrthoFinder runs
+      OG0000015  members per column [1, 6]  single-copy pair: False
+      OG0000025  members per column [1, 5]  single-copy pair: False
+      OG0000037  members per column [0, 6]  single-copy pair: False
+      OG0000172  members per column [0, 4]  single-copy pair: False
+      OG0000177  members per column [0, 4]  single-copy pair: False
+      OG0003117  members per column [0, 2]  single-copy pair: False
+      OG0003139  members per column [0, 2]  single-copy pair: False
+      OG0003172  members per column [0, 2]  single-copy pair: False
+      OG0003173  members per column [0, 2]  single-copy pair: False
+   /work/tohamy/bmc_revision_v1/job23_v1/ortho_out/Results_Nov28/Orthogroups/Orthogroups.tsv
+      orthogroups with a Plasmid 3 or 4 gene: 9; single-copy in both genomes: 0
+
+Saved /work/tohamy/bmc_revision_v1/job30_v1/figures/Figure_2_v10.png and /work/tohamy/bmc_revision_v1/job30_v1/figures/Figure_2_v10.svg
+Saved /work/tohamy/bmc_revision_v1/job30_v1/figures/fig2_v10_codon_usage_table.tsv
+--- version 9 table, for comparison
+Strain	Replicon	CDS	Codons	GC3 (%)	RSCU r with chromosome	Null r 2.5%	Null r 97.5%	Percent of null sets at or below the replicon r
+A. marinus	Chromosome	2736	848907	74.75	1			
+A. marinus	Chromid	672	219073	74.82	0.9989			
+A. marinus	Chromid-like replicon	154	51287	76.41	0.9971			
+A. confluentis	Chromosome	3137	954460	73.66	1			
+A. confluentis	Chromid	951	313981	73.13	0.9966			
+A. confluentis	Plasmid 1	198	55476	66.47	0.9328			
+A. confluentis	Plasmid 2	120	29132	70.37	0.9391			
+A. confluentis	Plasmid 3	13	2355	61.87	0.8325	0.9417	0.9892	0.00
+A. confluentis	Plasmid 4	11	1957	60.14	0.8350	0.9291	0.9873	0.00
+
+===== 3. SKANI 0.3.1 (the version named in the Methods)
+skani 0.3.1
+values are: ANI, aligned fraction of the second genome, aligned fraction of the first genome
+A. confluentis four, A. marinus (S13: 94.44 79.73 65.88) | 94.44 79.73 65.88
+A. confluentis six, A. marinus | 94.44 79.73 65.58
+A. confluentis four, MAG (S11: 98.53) | 98.53 88.08 78.79
+A. confluentis six, MAG | 98.53 88.08 78.43
+A. confluentis four, R86504 slow (S43: 80.7 35.88 27.36) | 80.70 35.88 27.36
+A. confluentis six, R86504 slow | 80.70 35.88 27.24
+A. marinus, R86504 slow (S43: 80.66 35.56 32.82) | 80.66 35.56 32.82
+A. confluentis four, R86504 min-af 1 (S43 unfiltered: 82.01 8.1 6.17) | 82.90 8.10 6.17
+A. confluentis six, R86504 min-af 1 | 82.90 8.10 6.15
+A. marinus, R86504 min-af 1 (S43 unfiltered: 81.06 7.76 7.17) | 81.69 7.76 7.17
+
+===== 4. READ DEPTH OF PLASMIDS 3 AND 4 ON THE SIX REPLICON MAPPING (for Table S8)
+samtools: samtools 1.25
+--- Illumina_mapq20
+cluster_001_consensus  positions 3230926  median 239.0  mean 238.7  SD 46.2  CV 0.194  breadth 99.37%
+small_plasmid_A  positions 12280  median 1617.0  mean 1256.9  SD 675.9  CV 0.538  breadth 87.16%
+small_plasmid_B  positions 8983  median 1948.0  mean 1940.8  SD 112.9  CV 0.058  breadth 100.00%
+--- Illumina_all
+cluster_001_consensus  positions 3230926  median 240.0  mean 242.7  SD 43.2  CV 0.178  breadth 100.00%
+small_plasmid_A  positions 12280  median 1621.0  mean 1500.2  SD 279.9  CV 0.187  breadth 100.00%
+small_plasmid_B  positions 8983  median 1948.0  mean 1940.8  SD 112.9  CV 0.058  breadth 100.00%
+--- Nanopore_all
+cluster_001_consensus  positions 3230926  median 292.0  mean 294.4  SD 41.1  CV 0.140  breadth 100.00%
+small_plasmid_A  positions 12280  median 161.0  mean 162.7  SD 9.6  CV 0.059  breadth 100.00%
+small_plasmid_B  positions 8983  median 96.0  mean 97.4  SD 7.2  CV 0.074  breadth 100.00%
+paper values to compare: Plasmid 3 (small_plasmid_A) Illumina 6.8, Nanopore 0.55; Plasmid 4 (small_plasmid_B) Illumina 8.2, Nanopore 0.33 (ratio of plasmid median to chromosome median)
+
+===== 5. BAKTA SUMMARY OF THE SMALL PLASMIDS (final run), for Table S2
+Sequence(s):
+Length: 21263
+Count: 2
+GC: 53.8
+N50: 12280
+N90: 8983
+N ratio: 0.0
+coding density: 61.8
+
+Annotation:
+tRNAs: 0
+tmRNAs: 0
+rRNAs: 0
+ncRNAs: 0
+ncRNA regions: 0
+CRISPR arrays: 0
+CDSs: 24
+pseudogenes: 0
+hypotheticals: 9
+sORFs: 0
+gaps: 0
+oriCs: 0
+oriVs: 0
+oriTs: 0
+
+Bakta:
+Software: v1.12.0
+Database: v6.0, full
+DOI: 10.1099/mgen.0.000685
+URL: github.com/oschwengers/bakta
+
+JOB 33 DONE, Wed Dec 16 16:34:53 CST 2026

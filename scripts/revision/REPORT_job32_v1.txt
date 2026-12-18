@@ -1,0 +1,77 @@
+JOB 32 v1, Wed Dec 16 16:25:43 CST 2026
+
+===== 1. OLD DNADIFF REPORTS MADE WITH FOUR REPLICONS (4,574,439 bp), REDONE WITH SIX
+dnadiff style report files found: 66
+comparisons redone: 26
+columns: n | A. confluentis is | old ANIm | new ANIm | old aligned ref | new aligned ref | old aligned query | new aligned query | other genome
+1 | ref | 82.5492 | 82.5492 | 154122(3.3692%) | 154122(3.3536%) | 141075(3.0602%) | 141075(3.0602%) | Pseudotabrizicola_alkalilacus_GCF_003443995.1.fasta
+2 | ref | 84.4978 | 84.4978 | 53869(1.1776%) | 53869(1.1722%) | 40451(1.0654%) | 40451(1.0654%) | Pseudorhodobacter_antarcticus_GCF_900110135.1.fasta
+3 | ref | 82.7580 | 82.7580 | 153162(3.3482%) | 153162(3.3327%) | 148247(2.8279%) | 148247(2.8279%) | Paracoccus_denitrificans_GCF_004063735.1.fasta
+4 | ref | 84.9736 | 84.9736 | 934322(20.4248%) | 934322(20.3303%) | 940725(26.9649%) | 940725(26.9649%) | Albirhodobacter_sp_R86504_GCF_042466415.1.fasta
+5 | ref | 82.4541 | 82.4566 | 133366(2.9155%) | 133585(2.9067%) | 125918(2.4792%) | 125912(2.4790%) | Cypionkella_psychrotolerans_GCF_001294535.1.fasta
+6 | ref | 82.7043 | 82.7043 | 267458(5.8468%) | 267458(5.8197%) | 268681(6.9392%) | 268681(6.9392%) | Rhodobacter_capsulatus_GCF_000021865.1.fasta
+7 | ref | 82.8974 | 82.8974 | 152957(3.3437%) | 152957(3.3283%) | 136709(3.3238%) | 136709(3.3238%) | Paracoccus_cavernae_CECT8482.fasta
+8 | ref | 82.4681 | 82.4681 | 151456(3.3109%) | 151456(3.2956%) | 146369(3.1615%) | 146369(3.1615%) | Cereibacter_sphaeroides_GCF_003324715.1.fasta
+9 | ref | 84.2678 | 84.2678 | 243787(5.3293%) | 245330(5.3382%) | 231429(7.0810%) | 231429(7.0810%) | Phaeovulum_veldkampii_DSM11550.fasta
+10 | ref | 83.2083 | 83.2083 | 308922(6.7532%) | 308922(6.7220%) | 292801(9.4992%) | 292801(9.4992%) | Sedimentimonas_flavescens_GCF_025154035.1.fasta
+11 | query | 94.6673 | 94.6673 | 3122869(82.6233%) | 3122869(82.6233%) | 3125377(68.3226%) | 3125377(68.0065%) | Albirhodobacter_marinus_JCM17680.fasta
+12 | ref | 82.5231 | 82.5231 | 219659(4.8019%) | 219659(4.7797%) | 203507(4.8499%) | 203507(4.8499%) | Frigidibacter_albus_GCF_014640395.1.fasta
+13 | query | 83.0515 | 83.0515 | 84843(2.4734%) | 84843(2.4734%) | 95050(2.0779%) | 95050(2.0682%) | Pseudorhodobacter_ferrugineus_GCF_000420745.1.fasta
+14 | query | 83.1407 | 83.1407 | 294918(8.7060%) | 294918(8.7060%) | 315600(6.8992%) | 315600(6.8673%) | Sedimentimonas_flavescens_GCF_019264375.1.fasta
+15 | query | 82.6859 | 82.6859 | 241576(6.5846%) | 241576(6.5846%) | 256260(5.6020%) | 256260(5.5761%) | Rhodobacter_capsulatus_GCF_003254295.1.fasta
+16 | query | 82.3913 | 82.3913 | 201814(4.0983%) | 201814(4.0983%) | 226329(4.9477%) | 226329(4.9248%) | Cereibacter_changlensis_GCF_003254335.1.fasta
+17 | query | 82.2759 | 82.2759 | 103054(2.5504%) | 103054(2.5504%) | 118496(2.5904%) | 118496(2.5784%) | Pseudotabrizicola_sediminis_GCF_004745575.1.fasta
+18 | ref | 94.6707 | 94.6707 | 3125052(68.3155%) | 3125052(67.9994%) | 3122538(82.6146%) | 3122538(82.6146%) | J17J1_polished_reoriented.fasta
+19 | ref | 98.4633 | 98.4617 | 3657281(79.9504%) | 3658113(79.5986%) | 3636528(88.8608%) | 3636896(88.8698%) | GCA_048262715.fna
+20 | query | 94.6673 | 94.6673 | 3122869(82.6233%) | 3122869(82.6233%) | 3125377(68.3226%) | 3125377(68.0065%) | J17J1_polished_reoriented.fasta
+21 | ref | 83.1145 | 83.1145 | 94578(2.0675%) | 94578(2.0580%) | 84420(2.4610%) | 84420(2.4610%) | Pseudorhodobacter_ferrugineus_GCF_000420745.1.fasta
+22 | ref | 83.1371 | 83.1371 | 315599(6.8992%) | 315599(6.8673%) | 294884(8.7050%) | 294884(8.7050%) | Sedimentimonas_flavescens_GCF_019264375.1.fasta
+23 | ref | 82.6746 | 82.6746 | 256640(5.6103%) | 256640(5.5843%) | 241954(6.5949%) | 241954(6.5949%) | Rhodobacter_capsulatus_GCF_003254295.1.fasta
+24 | ref | 82.3916 | 82.3916 | 226085(4.9424%) | 226085(4.9195%) | 201567(4.0933%) | 201567(4.0933%) | Cereibacter_changlensis_GCF_003254335.1.fasta
+25 | ref | 82.2755 | 82.2755 | 118496(2.5904%) | 118496(2.5784%) | 103054(2.5504%) | 103054(2.5504%) | Pseudotabrizicola_sediminis_GCF_004745575.1.fasta
+26 | query | 98.4620 | 98.4605 | 3636581(88.8621%) | 3636949(88.8711%) | 3657311(79.9510%) | 3658143(79.5992%) | GCA_048262715.fna
+largest change in ANIm between old and new: 0.0025
+
+===== 2. SKANI AGAINST THE SAME GENOMES (four = control, six = new)
+skani 0.3.2
+J17J1_polished_reoriented.fasta | four: 94.44 79.73 65.88 | six: 94.44 79.73 65.58   (ANI, aligned fraction of reference, aligned fraction of query)
+Albirhodobacter_marinus_JCM17680.fasta | four: 94.44 79.73 65.88 | six: 94.44 79.73 65.58   (ANI, aligned fraction of reference, aligned fraction of query)
+Albirhodobacter_sp_R86504_GCF_042466415.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Albirhodobacter_sp_R86504_GCF_042466415.1.fasta SLOW | four: 80.70 35.88 27.36 | six: 80.70 35.88 27.24
+Cereibacter_sphaeroides_GCF_003324715.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Cypionkella_psychrotolerans_GCF_001294535.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Frigidibacter_albus_GCF_014640395.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Paracoccus_cavernae_CECT8482.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Paracoccus_denitrificans_GCF_004063735.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Phaeovulum_veldkampii_DSM11550.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Pseudorhodobacter_antarcticus_GCF_900110135.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Pseudotabrizicola_alkalilacus_GCF_003443995.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Rhodobacter_capsulatus_GCF_000021865.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Sedimentimonas_flavescens_GCF_025154035.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+GCA_048262715.fna | four: 98.53 88.08 78.79 | six: 98.53 88.08 78.43   (ANI, aligned fraction of reference, aligned fraction of query)
+Cereibacter_changlensis_GCF_003254335.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Pseudorhodobacter_ferrugineus_GCF_000420745.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Pseudotabrizicola_sediminis_GCF_004745575.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Rhodobacter_capsulatus_GCF_003254295.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+Sedimentimonas_flavescens_GCF_019264375.1.fasta | four: no value | six: no value   (ANI, aligned fraction of reference, aligned fraction of query)
+
+===== 3. PLASMIDS 3 AND 4 AGAINST THE OTHER A. CONFLUENTIS REPLICONS, NUCMER (blocks of 200 bp or more)
+--- Ac_plasmid_3_12kb on Ac_chromosome  (target start, target end, plasmid start, plasmid end, target length, plasmid length, identity)
+   902393	905128	5054	2319	2736	2736	100.00
+--- Ac_plasmid_3_12kb on Ac_chromid  (target start, target end, plasmid start, plasmid end, target length, plasmid length, identity)
+   970337	971268	12253	11321	932	933	99.14
+--- Ac_plasmid_3_12kb on Ac_plasmid_1_194kb  (target start, target end, plasmid start, plasmid end, target length, plasmid length, identity)
+--- Ac_plasmid_3_12kb on Ac_plasmid_2_98kb  (target start, target end, plasmid start, plasmid end, target length, plasmid length, identity)
+--- Ac_plasmid_4_9kb on Ac_chromosome  (target start, target end, plasmid start, plasmid end, target length, plasmid length, identity)
+--- Ac_plasmid_4_9kb on Ac_chromid  (target start, target end, plasmid start, plasmid end, target length, plasmid length, identity)
+   350369	350631	4936	4679	263	258	86.69
+--- Ac_plasmid_4_9kb on Ac_plasmid_1_194kb  (target start, target end, plasmid start, plasmid end, target length, plasmid length, identity)
+--- Ac_plasmid_4_9kb on Ac_plasmid_2_98kb  (target start, target end, plasmid start, plasmid end, target length, plasmid length, identity)
+--- where the manuscript numbers (2,740 bp at 99.96 percent; 933 bp at 99.1 percent) appear in older reports
+/work/tohamy/bmc_revision_v1/job32_v1/REPORT_job32_v1.txt:70:--- where the manuscript numbers (2,740 bp at 99.96 percent; 933 bp at 99.1 percent) appear in older reports
+
+===== 4. THE TWO LEFTOVER CONTIGS OF JOB 31, KRAKEN2
+C	1	Paracoccaceae (taxid 31989)	1085
+U	2	unclassified (taxid 0)	1027
+
+JOB 32 DONE, Wed Dec 16 16:27:55 CST 2026
