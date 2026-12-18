@@ -12,4 +12,4 @@
 
 Figure scripts are in the figures folder: fig2_maps_v23.py (genome maps, Figure 1),
 fig2_v10.py (phylogeny, Figure 2), fig3_v21.py (earlier version of the genome maps).
-Sequences and annotation of Plasmids 3 and 4 are in the ncbi_plasmid_update folder.
+Sequences and annotation of Plasmids 3 and 4 are in the genomes folder.
