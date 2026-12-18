@@ -1,0 +1,7 @@
+SeqID	Replicon	Length (bp)	Topology	Status	MD5 of sequence
+Aconfluentis_chromid	chromid	1050841	circular	unchanged from SUB16315221	41bc4c992e151ffb7f81a8bf763c3888
+Aconfluentis_chromosome	chromosome	3230926	circular	unchanged from SUB16315221	3735d03bb86934491e2ea9dc3c630897
+Aconfluentis_plasmid2	Plasmid 2	98181	circular	unchanged from SUB16315221	d068050a3bb70c14cabd3fbd0d19d1ba
+Aconfluentis_plasmid1	Plasmid 1	194491	circular	unchanged from SUB16315221	af9f356f59500c76a02fa963fd2b3e04
+J31B2_p3	Plasmid 3	12280	circular	new	fb583359b23092903158f6ddb8088ab9
+J31B2_p4	Plasmid 4	8983	circular	new	0073ab029634a7a60275c8c8b528d49e
